@@ -1,19 +1,37 @@
 {
-  "name": "lorem-ipsum-inserter",
-  "version": "1.0.0",
+  "name": "loremfox",
+  "version": "1.2.0",
+  "description": "Firefox extension: insert lorem ipsum and test data into form fields via right-click or Alt+I.",
   "private": true,
+  "license": "MIT",
+  "author": "akaDeyve",
+  "homepage": "https://github.com/akaDeyve/loremfox#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akaDeyve/loremfox.git"
+  },
+  "bugs": "https://github.com/akaDeyve/loremfox/issues",
   "type": "module",
   "scripts": {
-    "build": "tsc --noEmit && vite build",
-    "zip": "npm run build && cd dist && zip -r ../lorem-ipsum.xpi .",
-    "lint:ext": "web-ext lint -s dist",
-    "start": "web-ext run -s dist"
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "icons": "node scripts/build-icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "web-ext lint --source-dir dist",
+    "check": "npm run typecheck && npm run build && npm run lint",
+    "start": "npm run build && web-ext run --source-dir dist",
+    "package": "node scripts/build.mjs --clean && web-ext build --source-dir dist --artifacts-dir web-ext-artifacts --overwrite-dest",
+    "source": "git archive --format=zip --output=web-ext-artifacts/loremfox-source.zip HEAD",
+    "release": "npm run check && npm run package && npm run source"
   },
   "devDependencies": {
     "@types/firefox-webext-browser": "^143.0.1",
-    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.5",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
     "web-ext": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=20.19"
   }
 }

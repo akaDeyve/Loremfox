@@ -1,4 +1,4 @@
-import type { Spec, SpecialKind } from "./types";
+import type { Spec, SpecialKind } from "../shared/types";
 
 const WORDS = (
   "a ac accumsan adipiscing aenean aliquam aliquet amet ante arcu at auctor augue bibendum " +
@@ -24,10 +24,10 @@ const STREETS = ["Hauptstraße", "Gartenweg", "Lindenallee", "Bahnhofstraße", "
 const CITIES = [["10115", "Berlin"], ["20095", "Hamburg"], ["80331", "München"], ["50667", "Köln"], ["60311", "Frankfurt am Main"]];
 
 const rand = (min: number, max: number) => min + Math.floor(Math.random() * (max - min + 1));
-const pick = <T>(a: readonly T[]): T => a[rand(0, a.length - 1)];
+const pick = <T>(a: readonly T[]): T => a[rand(0, a.length - 1)]!;
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const ENT: Record<string, string> = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" };
-const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ENT[c]);
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ENT[c] ?? c);
 const ascii = (s: string) =>
   s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
 

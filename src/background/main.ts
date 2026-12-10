@@ -1,8 +1,8 @@
 import { fake, generate } from "./lorem";
-import { insertIntoPage } from "./insert";
+import { insertIntoPage } from "../content/insert";
 import { buildMenus, parseOption, parseSpec, REPEAT, repeatTitle, ROOT, rootTitle } from "./menu";
 import { load, saveLast, saveSettings } from "./settings";
-import type { InsertResult, Payload, Settings, Spec } from "./types";
+import type { InsertResult, Payload, Settings, Spec } from "../shared/types";
 
 function makePayload(spec: Spec, settings: Settings, requireFocus: boolean, targetId: number | null): Payload {
   const { text, html } = generate(spec, settings.classicStart);

@@ -1,0 +1,44 @@
+{
+  "extDescription": { "message": "Lorem Ipsum & Testdaten per Rechtsklick oder Alt+I in Eingabefelder einfügen." },
+  "commandDescription": { "message": "Lorem Ipsum einfügen (letzte Auswahl aus dem Rechtsklick-Menü)" },
+
+  "menuInsert": { "message": "Lorem Ipsum einfügen" },
+  "menuCopy": { "message": "Lorem Ipsum kopieren" },
+  "menuRepeat": {
+    "message": "Wieder&holen: $LABEL$",
+    "placeholders": { "label": { "content": "$1" } }
+  },
+  "menuOneSentence": { "message": "1 Sa&tz" },
+  "menuOneParagraph": { "message": "1 Absat&z" },
+  "menuWords": { "message": "&Wörter" },
+  "menuSentences": { "message": "&Sätze" },
+  "menuParagraphs": { "message": "&Absätze" },
+  "menuChars": { "message": "&Zeichen (exakt)" },
+  "menuTestData": { "message": "&Testdaten" },
+  "menuSettings": { "message": "&Einstellungen" },
+
+  "unitWord": { "message": "Wort" },
+  "unitWords": { "message": "Wörter" },
+  "unitSentence": { "message": "Satz" },
+  "unitSentences": { "message": "Sätze" },
+  "unitParagraph": { "message": "Absatz" },
+  "unitParagraphs": { "message": "Absätze" },
+  "unitChar": { "message": "Zeichen" },
+  "unitChars": { "message": "Zeichen" },
+
+  "specialTitle": { "message": "Überschrift" },
+  "specialList": { "message": "Aufzählung" },
+  "specialName": { "message": "Name" },
+  "specialEmail": { "message": "E-Mail" },
+  "specialPhone": { "message": "Telefon" },
+  "specialUrl": { "message": "URL" },
+  "specialAddress": { "message": "Adresse" },
+  "specialDate": { "message": "Datum" },
+  "specialNumber": { "message": "Zahl" },
+
+  "optClassicStart": { "message": "Mit „Lorem ipsum dolor sit amet…“ beginnen" },
+  "optReplace": { "message": "Feldinhalt ersetzen" },
+  "optRespectMaxLength": { "message": "maxlength des Feldes beachten" },
+  "optSmartTypes": { "message": "Passende Daten für E-Mail-/URL-/Tel-/Zahl-Felder" },
+  "optRichHtml": { "message": "Rich-Text: Absätze als <p>, Listen als <ul>" }
+}

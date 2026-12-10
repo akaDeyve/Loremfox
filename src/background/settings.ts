@@ -1,4 +1,4 @@
-import type { Settings, Spec } from "./types";
+import type { Settings, Spec } from "../shared/types";
 
 export const DEFAULT_SETTINGS: Settings = {
   classicStart: true,

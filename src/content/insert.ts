@@ -1,4 +1,4 @@
-import type { InsertResult, Payload } from "./types";
+import type { InsertResult, Payload } from "../shared/types";
 
 /**
  * Wird per scripting.executeScript in die Seite injiziert.

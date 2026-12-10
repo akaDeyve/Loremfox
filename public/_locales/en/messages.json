@@ -1,0 +1,44 @@
+{
+  "extDescription": { "message": "Insert lorem ipsum and test data into form fields via right-click or Alt+I." },
+  "commandDescription": { "message": "Insert lorem ipsum (last choice from the context menu)" },
+
+  "menuInsert": { "message": "Insert Lorem Ipsum" },
+  "menuCopy": { "message": "Copy Lorem Ipsum" },
+  "menuRepeat": {
+    "message": "Re&peat: $LABEL$",
+    "placeholders": { "label": { "content": "$1" } }
+  },
+  "menuOneSentence": { "message": "1 &sentence" },
+  "menuOneParagraph": { "message": "1 p&aragraph" },
+  "menuWords": { "message": "&Words" },
+  "menuSentences": { "message": "S&entences" },
+  "menuParagraphs": { "message": "&Paragraphs" },
+  "menuChars": { "message": "&Characters (exact)" },
+  "menuTestData": { "message": "&Test data" },
+  "menuSettings": { "message": "Settin&gs" },
+
+  "unitWord": { "message": "word" },
+  "unitWords": { "message": "words" },
+  "unitSentence": { "message": "sentence" },
+  "unitSentences": { "message": "sentences" },
+  "unitParagraph": { "message": "paragraph" },
+  "unitParagraphs": { "message": "paragraphs" },
+  "unitChar": { "message": "character" },
+  "unitChars": { "message": "characters" },
+
+  "specialTitle": { "message": "Heading" },
+  "specialList": { "message": "Bullet list" },
+  "specialName": { "message": "Name" },
+  "specialEmail": { "message": "Email" },
+  "specialPhone": { "message": "Phone" },
+  "specialUrl": { "message": "URL" },
+  "specialAddress": { "message": "Address" },
+  "specialDate": { "message": "Date" },
+  "specialNumber": { "message": "Number" },
+
+  "optClassicStart": { "message": "Start with “Lorem ipsum dolor sit amet…”" },
+  "optReplace": { "message": "Replace the field's content" },
+  "optRespectMaxLength": { "message": "Respect the field's maxlength" },
+  "optSmartTypes": { "message": "Matching data for email/URL/phone/number fields" },
+  "optRichHtml": { "message": "Rich text: paragraphs as <p>, lists as <ul>" }
+}

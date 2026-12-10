@@ -1,20 +1,24 @@
 {
   "manifest_version": 3,
-  "name": "Lorem Ipsum Inserter",
-  "version": "1.1.0",
-  "description": "Lorem Ipsum & Testdaten per Rechtsklick oder Alt+I in Eingabefelder einfügen.",
+  "name": "Loremfox",
+  "version": "1.2.0",
+  "default_locale": "en",
+  "description": "__MSG_extDescription__",
+  "author": "akaDeyve",
+  "homepage_url": "https://github.com/akaDeyve/loremfox",
   "icons": {
-    "48": "icons/icon.svg",
-    "96": "icons/icon.svg"
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "64": "icons/icon-64.png",
+    "128": "icons/icon-128.png"
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "lorem-ipsum-inserter@local",
-      "strict_min_version": "128.0",
+      "id": "loremfox@akadeyve.github.io",
+      "strict_min_version": "142.0",
       "data_collection_permissions": {
-        "required": [
-          "none"
-        ]
+        "required": ["none"]
       }
     }
   },
@@ -28,7 +32,7 @@
       "suggested_key": {
         "default": "Alt+I"
       },
-      "description": "Lorem Ipsum einfügen (letzte Auswahl aus dem Rechtsklick-Menü)"
+      "description": "__MSG_commandDescription__"
     }
   },
   "permissions": [
