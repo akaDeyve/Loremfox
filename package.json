@@ -1,0 +1,19 @@
+{
+  "name": "lorem-ipsum-inserter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "zip": "npm run build && cd dist && zip -r ../lorem-ipsum.xpi .",
+    "lint:ext": "web-ext lint -s dist",
+    "start": "web-ext run -s dist"
+  },
+  "devDependencies": {
+    "@types/firefox-webext-browser": "^143.0.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "web-ext": "^10.9.0"
+  }
+}
