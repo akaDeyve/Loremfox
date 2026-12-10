@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Lorem Ipsum Inserter",
+  "version": "1.1.0",
+  "description": "Lorem Ipsum & Testdaten per Rechtsklick oder Alt+I in Eingabefelder einfügen.",
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "lorem-ipsum-inserter@local",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "commands": {
+    "insert-last": {
+      "suggested_key": {
+        "default": "Alt+I"
+      },
+      "description": "Lorem Ipsum einfügen (letzte Auswahl aus dem Rechtsklick-Menü)"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "menus",
+    "storage",
+    "clipboardWrite"
+  ]
+}
