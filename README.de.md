@@ -26,8 +26,6 @@ Zwischenablage.
 
 **Datenschutz:** keine Netzwerkanfragen, keine Datenerhebung.
 
-Bauen und starten: `npm install`, danach öffnet `npm start` Firefox mit der Extension.
-
 Lizenz: [MIT](LICENSE)
 
 ## Screenshots
@@ -36,6 +34,42 @@ Lizenz: [MIT](LICENSE)
   <img src="docs/screenshot.png" width="640" alt="Demoformular, von Loremfox mit E-Mail, URL, Zahl und Lorem Ipsum gefüllt">
   <br><sub>Mit Alt+I gefülltes Demoformular</sub>
 </p>
+
+## Schnellstart
+
+```bash
+npm install
+npm start          # bauen + Firefox mit der Extension starten
+```
+
+Oder nach `npm run build` manuell laden: `about:debugging` → **Dieser Firefox** → **Temporäres Add-on laden** →
+`dist/manifest.json`. Nach jedem Build dort auf **Neu laden** klicken.
+
+| Befehl | Beschreibung |
+| --- | --- |
+| `npm run dev` | Build im Watch-Modus |
+| `npm run check` | Typecheck + Build + `web-ext lint` |
+| `npm run icons` | PNG-Icons aus `public/icons/icon.svg` neu erzeugen |
+| `npm run release` | Prüfen, dann AMO-Paket und Quellcode-Archiv bauen |
+
+## Benutzung
+
+1. Rechtsklick auf ein Feld und einen Eintrag unter **Lorem Ipsum einfügen** wählen.
+2. <kbd>Alt</kbd>+<kbd>I</kbd> fügt dieselbe Auswahl erneut ein.
+
+## Optionen
+
+Im Kontextmenü unter **Einstellungen**:
+
+| Option | Standard |
+| --- | --- |
+| Mit „Lorem ipsum dolor sit amet…“ beginnen | an |
+| Feldinhalt ersetzen | aus |
+| maxlength des Feldes beachten | an |
+| Passende Daten für E-Mail-/URL-/Tel-/Zahl-Felder | an |
+| Rich-Text: Absätze als `<p>`, Listen als `<ul>` | an |
+
+Den Shortcut änderst du unter `about:addons` → Zahnrad → *Erweiterungs-Tastenkombinationen verwalten*.
 
 ## Codestruktur
 

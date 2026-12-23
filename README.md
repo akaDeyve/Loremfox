@@ -25,8 +25,6 @@ paragraphs, an exact length or test data such as names, emails and addresses (Ge
 
 **Privacy:** no network requests, no data collection.
 
-Build and start: `npm install`, then `npm start` opens Firefox with the extension.
-
 License: [MIT](LICENSE)
 
 ## Screenshots
@@ -35,6 +33,42 @@ License: [MIT](LICENSE)
   <img src="docs/screenshot.png" width="640" alt="Demo form filled by Loremfox with an email, a URL, a number and lorem ipsum">
   <br><sub>Demo form filled with Alt+I</sub>
 </p>
+
+## Quick start
+
+```bash
+npm install
+npm start          # build + start Firefox with the extension
+```
+
+Or load it manually after `npm run build`: `about:debugging` → **This Firefox** → **Load Temporary Add-on** →
+`dist/manifest.json`. After every build click **Reload** there.
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Build in watch mode |
+| `npm run check` | Typecheck + build + `web-ext lint` |
+| `npm run icons` | Regenerate PNG icons from `public/icons/icon.svg` |
+| `npm run release` | Check, then build the AMO package and source archive |
+
+## Usage
+
+1. Right-click a field and pick an entry under **Insert Lorem Ipsum**.
+2. Press <kbd>Alt</kbd>+<kbd>I</kbd> to insert the same choice again.
+
+## Options
+
+In the context menu under **Settings**:
+
+| Option | Default |
+| --- | --- |
+| Start with "Lorem ipsum dolor sit amet…" | on |
+| Replace the field's content | off |
+| Respect the field's maxlength | on |
+| Matching data for email/URL/phone/number fields | on |
+| Rich text: paragraphs as `<p>`, lists as `<ul>` | on |
+
+Change the shortcut under `about:addons` → gear icon → *Manage Extension Shortcuts*.
 
 ## Code structure
 
